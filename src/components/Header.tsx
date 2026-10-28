@@ -52,7 +52,7 @@ export default function Header({
       <div className="relative h-64 md:h-80 w-full overflow-hidden bg-rose-950" id="hero-banner">
         <img
           src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?w=1600&auto=format&fit=crop&q=80"
-          alt="Mi Amor Floricultura Banner"
+          alt="Casa e Jardim Floricultura Banner"
           className="absolute inset-0 w-full h-full object-cover opacity-50 select-none scale-105 filter blur-[0.5px]"
           referrerPolicy="no-referrer"
         />
@@ -69,7 +69,7 @@ export default function Header({
           <div className="flex items-center gap-4 flex-wrap">
             <Logo size="md" showText={false} className="shadow-lg rounded-full" />
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-white font-semibold tracking-wide">
-              Mi Amor <span className="text-rose-300 italic font-normal">Floricultura</span>
+              Casa e Jardim <span className="text-rose-300 italic font-normal">Floricultura</span>
             </h1>
           </div>
           <p className="text-rose-100/90 font-sans text-sm md:text-base max-w-2xl mt-3 font-light">
@@ -95,7 +95,7 @@ export default function Header({
           {/* Direct WhatsApp link at the beginning of the page */}
           <div className="flex items-center gap-2">
             <a
-              href="https://wa.me/5522999301051"
+              href="https://wa.me/55229997791038"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-1.5 rounded-full font-bold text-xs shadow-md hover:shadow-lg transition duration-200"

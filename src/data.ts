@@ -31,8 +31,7 @@ export const CATALOG: Product[] = [
     tag: 'Mais Vendido',
     image: 'https://res.cloudinary.com/uepofhc6/image/upload/v1791402696/7.png',
     images: [
-      'https://res.cloudinary.com/uepofhc6/image/upload/v1791402696/7.png',
-      'https://res.cloudinary.com/uepofhc6/image/upload/v1791402700/WhatsApp_Image_2026-10-06_at_16.41.06.jpg'
+      'https://res.cloudinary.com/uepofhc6/image/upload/v1791402696/7.png'
     ],
     description: 'Uma clássica e poderosa declaração de amor com 12 rosas de altíssima qualidade, embaladas harmoniosamente em papel decorativo vermelho texturizado e finalizadas com um lindo laço.',
     details: [

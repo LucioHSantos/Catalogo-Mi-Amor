@@ -26,8 +26,8 @@ export default function Logo({
   return (
     <div className={`flex flex-col items-center justify-center text-center select-none ${className}`} id={`logo-container-${size}`}>
       <img
-        src="https://res.cloudinary.com/dvbadeh7n/image/upload/v1782492314/sem_fundobranco_hzs1gf.png"
-        alt="Mi Amor Floricultura Logo"
+        src="https://res.cloudinary.com/uepofhc6/image/upload/v1793211293/logoCasa.png"
+        alt="Casa e Jardim Floricultura Logo"
         className={`${dimensions} object-contain rounded-full`}
         referrerPolicy="no-referrer"
         id={`logo-img-${size}`}

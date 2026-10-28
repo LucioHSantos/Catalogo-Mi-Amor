@@ -14,8 +14,8 @@ export default function App() {
   const [selectedCategory, setSelectedCategory] = React.useState<FlowerCategory>('all');
   const [sortBy, setSortBy] = React.useState<'recommended' | 'price-asc' | 'price-desc'>('recommended');
   
-  // WhatsApp Configuration (Fixed phone: 5522999301051 as requested)
-  const whatsAppNumber = '5522999301051';
+  // WhatsApp Configuration (Fixed phone: 55229997791038 as requested)
+  const whatsAppNumber = '55229997791038';
 
   // Shopping Cart State
   const [cartItems, setCartItems] = React.useState<CartItem[]>(() => {
@@ -95,7 +95,7 @@ export default function App() {
       }
     }
     
-    let text = `🌸 *CONTATO DE INTERESSE - MI AMOR FLORICULTURA* 🌸\n\n`;
+    let text = `🌸 *CONTATO DE INTERESSE - CASA E JARDIM FLORICULTURA* 🌸\n\n`;
     text += `Olá! Fiquei muito interessado(a) no seguinte produto do catálogo:\n\n`;
     text += `• *${quantity}x ${product.name}${optionText}*\n`;
     text += `  _Status: ${availabilityBadge}_\n`;
@@ -109,7 +109,7 @@ export default function App() {
       text += `  _Link da imagem escolhida:_ ${selectedImage}\n\n`;
     }
     text += `Poderia me informar a disponibilidade e prazo de entrega para meu endereço?\n\n`;
-    text += `_Interesse enviado via Catálogo Mi Amor_ ✨`;
+    text += `_Interesse enviado via Catálogo Casa e Jardim_ ✨`;
 
     const encoded = encodeURIComponent(text);
     window.open(`https://api.whatsapp.com/send?phone=${whatsAppNumber}&text=${encoded}`, '_blank', 'referrerPolicy=no-referrer');
@@ -260,7 +260,7 @@ export default function App() {
               <div className="flex items-center gap-3">
                 <Logo size="sm" showText={false} className="shadow-md rounded-full bg-white/10 p-0.5 border border-white/20" />
                 <h3 className="font-serif text-2xl font-bold text-white tracking-wide">
-                  Mi Amor <span className="text-rose-300 italic font-normal">Floricultura</span>
+                  Casa e Jardim <span className="text-rose-300 italic font-normal">Floricultura</span>
                 </h3>
               </div>
               <p className="text-xs text-rose-200/75 leading-relaxed font-light">
@@ -268,7 +268,7 @@ export default function App() {
               </p>
               <div className="flex items-center gap-3 mt-5 text-rose-300">
                 <span className="text-xs font-bold uppercase tracking-wider text-white">Siga-nos:</span>
-                <span className="text-xs font-light hover:text-white cursor-pointer transition">@miamor.floricultura</span>
+                <span className="text-xs font-light hover:text-white cursor-pointer transition">@casaejardim.floricultura</span>
               </div>
             </div>
 
@@ -305,7 +305,7 @@ export default function App() {
               <div className="space-y-3.5 text-xs text-rose-200/80 font-light">
                 <div className="flex items-start gap-2">
                   <span className="text-base text-rose-400 shrink-0">📍</span>
-                  <span>Sede Central Mi Amor Floricultura • Entregas rápidas em domicílio ou retirada agendada na floricultura.</span>
+                  <span>Sede Central Casa e Jardim Floricultura • Entregas rápidas em domicílio ou retirada agendada na floricultura.</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <span className="text-base text-rose-400 shrink-0">🕒</span>
@@ -328,7 +328,7 @@ export default function App() {
 
           {/* Bottom Copyright and watermark */}
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-rose-300/70 font-light">
-            <p>© 2026 Mi Amor Floricultura. Todos os direitos reservados. Feito com amor.</p>
+            <p>© 2026 Casa e Jardim Floricultura. Todos os direitos reservados. Feito com amor.</p>
             <div className="flex items-center gap-2">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
               <span>Plataforma de Vendas Ativa via WhatsApp</span>

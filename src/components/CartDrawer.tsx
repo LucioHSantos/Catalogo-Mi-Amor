@@ -65,7 +65,7 @@ export default function CartDrawer({
     // Formatting recipient & delivery info
     const deliveryEmoji = deliveryType === 'delivery' ? '🚗 Entrega a Domicílio' : '🏪 Retirada na Floricultura';
     
-    let messageText = `🌸 *NOVO PEDIDO - MI AMOR FLORICULTURA* 🌸\n\n`;
+    let messageText = `🌸 *NOVO PEDIDO - CASA E JARDIM FLORICULTURA* 🌸\n\n`;
     messageText += `👤 *Cliente:* ${customerName || 'Não informado'}\n`;
     messageText += `📍 *Opção:* ${deliveryEmoji}\n`;
     
