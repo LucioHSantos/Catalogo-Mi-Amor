@@ -12,6 +12,7 @@ interface HeaderProps {
   setSortBy: (sort: 'recommended' | 'price-asc' | 'price-desc') => void;
   whatsAppNumber: string;
   setWhatsAppNumber: (num: string) => void;
+  hasGirassois?: boolean;
 }
 
 export default function Header({
@@ -23,6 +24,7 @@ export default function Header({
   setSortBy,
   whatsAppNumber,
   setWhatsAppNumber,
+  hasGirassois = true,
 }: HeaderProps) {
   const [isEditingPhone, setIsEditingPhone] = React.useState(false);
   const [tempPhone, setTempPhone] = React.useState(whatsAppNumber);
@@ -95,7 +97,7 @@ export default function Header({
           {/* Direct WhatsApp link at the beginning of the page */}
           <div className="flex items-center gap-2">
             <a
-              href="https://wa.me/55229997791038"
+              href="https://wa.me/5522997791038"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-1.5 rounded-full font-bold text-xs shadow-md hover:shadow-lg transition duration-200"
@@ -136,17 +138,19 @@ export default function Header({
               <span>🌹</span>
               Rosas
             </button>
-            <button
-              onClick={() => setSelectedCategory('girassois')}
-              className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs md:text-sm font-medium transition duration-200 ${
-                selectedCategory === 'girassois'
-                  ? 'bg-rose-600 text-white shadow-sm'
-                  : 'text-rose-800 hover:bg-rose-100/50'
-              }`}
-            >
-              <span>🌻</span>
-              Girassóis
-            </button>
+            {hasGirassois && (
+              <button
+                onClick={() => setSelectedCategory('girassois')}
+                className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs md:text-sm font-medium transition duration-200 ${
+                  selectedCategory === 'girassois'
+                    ? 'bg-rose-600 text-white shadow-sm'
+                    : 'text-rose-800 hover:bg-rose-100/50'
+                }`}
+              >
+                <span>🌻</span>
+                Girassóis
+              </button>
+            )}
             <button
               onClick={() => setSelectedCategory('campo')}
               className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs md:text-sm font-medium transition duration-200 ${

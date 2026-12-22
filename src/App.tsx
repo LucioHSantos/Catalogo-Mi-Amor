@@ -14,8 +14,8 @@ export default function App() {
   const [selectedCategory, setSelectedCategory] = React.useState<FlowerCategory>('all');
   const [sortBy, setSortBy] = React.useState<'recommended' | 'price-asc' | 'price-desc'>('recommended');
   
-  // WhatsApp Configuration (Fixed phone: 55229997791038 as requested)
-  const whatsAppNumber = '55229997791038';
+  // WhatsApp Configuration (Fixed phone: 5522997791038 as requested)
+  const whatsAppNumber = '5522997791038';
 
   // Shopping Cart State
   const [cartItems, setCartItems] = React.useState<CartItem[]>(() => {
@@ -158,6 +158,17 @@ export default function App() {
     return result;
   }, [selectedCategory, searchQuery, sortBy]);
 
+  const hasGirassois = React.useMemo(
+    () =>
+      CATALOG.some(
+        (p) =>
+          p.category === 'buques' &&
+          p.available &&
+          (p.name.toLowerCase().includes('girass') || p.description.toLowerCase().includes('girass'))
+      ),
+    []
+  );
+
   const totalCartCount = cartItems.reduce((acc, item) => acc + item.quantity, 0);
 
   return (
@@ -179,6 +190,7 @@ export default function App() {
         setSortBy={setSortBy}
         whatsAppNumber={whatsAppNumber}
         setWhatsAppNumber={() => {}}
+        hasGirassois={hasGirassois}
       />
 
       {/* Main Catalog Section */}
@@ -223,12 +235,14 @@ export default function App() {
               >
                 Buscar "Rosas"
               </button>
-              <button
-                onClick={() => setSearchQuery('Girassol')}
-                className="bg-rose-50 hover:bg-rose-100 text-rose-800 text-xs font-semibold px-4 py-2.5 rounded-xl transition border border-rose-200"
-              >
-                Buscar "Girassol"
-              </button>
+              {hasGirassois && (
+                <button
+                  onClick={() => setSearchQuery('Girassol')}
+                  className="bg-rose-50 hover:bg-rose-100 text-rose-800 text-xs font-semibold px-4 py-2.5 rounded-xl transition border border-rose-200"
+                >
+                  Buscar "Girassol"
+                </button>
+              )}
             </div>
           </div>
         ) : (
