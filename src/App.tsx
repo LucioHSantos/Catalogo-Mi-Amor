@@ -169,6 +169,17 @@ export default function App() {
     []
   );
 
+  const hasLirios = React.useMemo(
+    () =>
+      CATALOG.some(
+        (p) =>
+          p.category === 'buques' &&
+          p.available &&
+          (p.name.toLowerCase().includes('lírio') || p.name.toLowerCase().includes('lirio'))
+      ),
+    []
+  );
+
   const totalCartCount = cartItems.reduce((acc, item) => acc + item.quantity, 0);
 
   return (
@@ -191,6 +202,7 @@ export default function App() {
         whatsAppNumber={whatsAppNumber}
         setWhatsAppNumber={() => {}}
         hasGirassois={hasGirassois}
+        hasLirios={hasLirios}
       />
 
       {/* Main Catalog Section */}

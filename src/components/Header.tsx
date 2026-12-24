@@ -13,6 +13,7 @@ interface HeaderProps {
   whatsAppNumber: string;
   setWhatsAppNumber: (num: string) => void;
   hasGirassois?: boolean;
+  hasLirios?: boolean;
 }
 
 export default function Header({
@@ -25,6 +26,7 @@ export default function Header({
   whatsAppNumber,
   setWhatsAppNumber,
   hasGirassois = true,
+  hasLirios = true,
 }: HeaderProps) {
   const [isEditingPhone, setIsEditingPhone] = React.useState(false);
   const [tempPhone, setTempPhone] = React.useState(whatsAppNumber);
@@ -162,17 +164,19 @@ export default function Header({
               <span>💐</span>
               Flores do Campo
             </button>
-            <button
-              onClick={() => setSelectedCategory('lirios')}
-              className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs md:text-sm font-medium transition duration-200 ${
-                selectedCategory === 'lirios'
-                  ? 'bg-rose-600 text-white shadow-sm'
-                  : 'text-rose-800 hover:bg-rose-100/50'
-              }`}
-            >
-              <span>🤍</span>
-              Lírios
-            </button>
+            {hasLirios && (
+              <button
+                onClick={() => setSelectedCategory('lirios')}
+                className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs md:text-sm font-medium transition duration-200 ${
+                  selectedCategory === 'lirios'
+                    ? 'bg-rose-600 text-white shadow-sm'
+                    : 'text-rose-800 hover:bg-rose-100/50'
+                }`}
+              >
+                <span>🤍</span>
+                Lírios
+              </button>
+            )}
           </div>
 
           {/* Search Box */}

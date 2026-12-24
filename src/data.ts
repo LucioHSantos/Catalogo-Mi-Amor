@@ -252,7 +252,7 @@ export const CATALOG: Product[] = [
     name: 'Buquê Charme - Lírios P',
     price: 189.90,
     category: 'buques',
-    available: true,
+    available: false,
     tag: 'Sofisticado',
     image: 'https://res.cloudinary.com/uepofhc6/image/upload/v1792010393/lirio1.png',
     images: [
@@ -273,7 +273,7 @@ export const CATALOG: Product[] = [
     name: 'Buquê Namoradeira - Lírios M',
     price: 349.90,
     category: 'buques',
-    available: true,
+    available: false,
     tag: 'Buquê de cinema',
     image: 'https://res.cloudinary.com/uepofhc6/image/upload/v1791402696/4.png',
     images: [
