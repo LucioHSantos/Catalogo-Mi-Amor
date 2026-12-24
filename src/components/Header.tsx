@@ -97,7 +97,7 @@ export default function Header({
           {/* Direct WhatsApp link at the beginning of the page */}
           <div className="flex items-center gap-2">
             <a
-              href="https://wa.me/5522997791038"
+              href="https://wa.me/5522999301051"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-1.5 rounded-full font-bold text-xs shadow-md hover:shadow-lg transition duration-200"

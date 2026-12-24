@@ -14,8 +14,8 @@ export default function App() {
   const [selectedCategory, setSelectedCategory] = React.useState<FlowerCategory>('all');
   const [sortBy, setSortBy] = React.useState<'recommended' | 'price-asc' | 'price-desc'>('recommended');
   
-  // WhatsApp Configuration (Fixed phone: 5522997791038 as requested)
-  const whatsAppNumber = '5522997791038';
+  // WhatsApp Configuration (Fixed phone: 5522999301051 as requested)
+  const whatsAppNumber = '5522999301051';
 
   // Shopping Cart State
   const [cartItems, setCartItems] = React.useState<CartItem[]>(() => {

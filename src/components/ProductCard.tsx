@@ -155,7 +155,7 @@ export default function ProductCard({
           <div className="flex flex-col gap-2" id={`actions-${product.id}`}>
             {product.available ? (
               <a
-                href={`https://wa.me/5522997791038?text=${encodeURIComponent(`Olá! Gostaria de fazer a encomenda do seguinte item:\n🌹 *${product.name}*\nValor: R$ ${product.price.toFixed(2).replace('.', ',')}`)}`}
+                href={`https://wa.me/5522999301051?text=${encodeURIComponent(`Olá! Gostaria de fazer a encomenda do seguinte item:\n🌹 *${product.name}*\nValor: R$ ${product.price.toFixed(2).replace('.', ',')}`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white w-full py-2.5 rounded-xl text-xs font-bold shadow-md hover:shadow-lg transition duration-200"
@@ -165,7 +165,7 @@ export default function ProductCard({
               </a>
             ) : (
               <a
-                href={`https://wa.me/5522997791038?text=${encodeURIComponent(`Olá! Gostaria de consultar sobre o item:\n🌹 *${product.name}* (Esgotado para hoje)\nValor de referência: R$ ${product.price.toFixed(2).replace('.', ',')}\nGostaria de encomendar para outra data!`)}`}
+                href={`https://wa.me/5522999301051?text=${encodeURIComponent(`Olá! Gostaria de consultar sobre o item:\n🌹 *${product.name}* (Esgotado para hoje)\nValor de referência: R$ ${product.price.toFixed(2).replace('.', ',')}\nGostaria de encomendar para outra data!`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 bg-[#7F0000] hover:bg-[#660000] text-white w-full py-2.5 rounded-xl text-xs font-bold shadow transition duration-200"
