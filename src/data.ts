@@ -89,7 +89,7 @@ export const CATALOG: Product[] = [
   {
     id: 'ramalhete-de-flores',
     name: 'Ramalhete de Flores (2 Flores)',
-    price: 69.90,
+    price: 89.90,
     category: 'buques',
     available: true,
     tag: 'Econômico',
