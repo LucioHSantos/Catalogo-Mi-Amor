@@ -87,28 +87,6 @@
     /></noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
-    <script type="module">
-      window.addEventListener('DOMContentLoaded', async function initChat() {
-        try {
-          const module = await import('https://agent-factory-chat.hostgator.io/scripts/start-chat.js');
-          const BubbleChat = module?.default || module?.BubbleChat || window.BubbleChat;
-          if (BubbleChat) {
-            const hashId = '45303990-ff71-4487-bc33-f71ef183f228';
-            const bubbleChat = new BubbleChat(hashId, 'prod');
-            if (bubbleChat && typeof bubbleChat.open === 'function') {
-              try {
-                const openResult = bubbleChat.open();
-                if (openResult && typeof openResult.catch === 'function') {
-                  openResult.catch(function() {});
-                }
-              } catch (openErr) {}
-            }
-          }
-        } catch (err) {
-          console.warn('Aviso ao carregar agente de chat:', err);
-        }
-      });
-    </script>
   </body>
 </html>
 

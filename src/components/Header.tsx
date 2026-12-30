@@ -12,6 +12,7 @@ interface HeaderProps {
   setSortBy: (sort: 'recommended' | 'price-asc' | 'price-desc') => void;
   whatsAppNumber: string;
   setWhatsAppNumber: (num: string) => void;
+  hasRosas?: boolean;
   hasGirassois?: boolean;
   hasLirios?: boolean;
 }
@@ -25,6 +26,7 @@ export default function Header({
   setSortBy,
   whatsAppNumber,
   setWhatsAppNumber,
+  hasRosas = true,
   hasGirassois = true,
   hasLirios = true,
 }: HeaderProps) {
@@ -129,17 +131,19 @@ export default function Header({
               <Flower className="w-4 h-4" />
               Todos os Buquês
             </button>
-            <button
-              onClick={() => setSelectedCategory('rosas')}
-              className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs md:text-sm font-medium transition duration-200 ${
-                selectedCategory === 'rosas'
-                  ? 'bg-rose-600 text-white shadow-sm'
-                  : 'text-rose-800 hover:bg-rose-100/50'
-              }`}
-            >
-              <span>🌹</span>
-              Rosas
-            </button>
+            {hasRosas && (
+              <button
+                onClick={() => setSelectedCategory('rosas')}
+                className={`flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs md:text-sm font-medium transition duration-200 ${
+                  selectedCategory === 'rosas'
+                    ? 'bg-rose-600 text-white shadow-sm'
+                    : 'text-rose-800 hover:bg-rose-100/50'
+                }`}
+              >
+                <span>🌹</span>
+                Rosas
+              </button>
+            )}
             {hasGirassois && (
               <button
                 onClick={() => setSelectedCategory('girassois')}

@@ -7,7 +7,7 @@ export const CATALOG: Product[] = [
     name: 'Buquê Amor Infinito (18 Rosas)',
     price: 359.90,
     category: 'buques',
-    available: true,
+    available: false,
     tag: 'Premium',
     image: 'https://res.cloudinary.com/uepofhc6/image/upload/v1790792838/WhatsApp_Image_2026-08-24_at_16.21.49.jpg',
     images: [
@@ -27,7 +27,7 @@ export const CATALOG: Product[] = [
     name: 'Buquê Apaixonado (12 Rosas)',
     price: 199.90,
     category: 'buques',
-    available: true,
+    available: false,
     tag: 'Mais Vendido',
     image: 'https://res.cloudinary.com/uepofhc6/image/upload/v1791402696/7.png',
     images: [
@@ -47,7 +47,7 @@ export const CATALOG: Product[] = [
     name: 'Buquê Encantado (6 Rosas)',
     price: 159.90,
     category: 'buques',
-    available: true,
+    available: false,
     tag: 'Clássico',
     image: 'https://res.cloudinary.com/uepofhc6/image/upload/v1791402697/WhatsApp_Image_2026-10-02_at_15.47.07_1.jpg',
     images: [
@@ -69,7 +69,7 @@ export const CATALOG: Product[] = [
     name: 'Buquê Mimo (03 Rosas)',
     price: 89.90,
     category: 'buques',
-    available: true,
+    available: false,
     tag: 'Delicado',
     image: 'https://res.cloudinary.com/uepofhc6/image/upload/v1791402696/10.png',
     images: [
@@ -91,7 +91,7 @@ export const CATALOG: Product[] = [
     name: 'Ramalhete de Flores (2 Flores)',
     price: 89.90,
     category: 'buques',
-    available: true,
+    available: false,
     tag: 'Econômico',
     image: 'https://res.cloudinary.com/uepofhc6/image/upload/v1790792828/ramalhete1_hf0eu9.png',
     images: [
@@ -154,7 +154,7 @@ export const CATALOG: Product[] = [
     name: 'Buquê Mi Amoreco (3x3 Rosas e Girassóis)',
     price: 149.90,
     category: 'buques',
-    available: true,
+    available: false,
     tag: 'Rosas e Girassóis',
     image: 'https://res.cloudinary.com/uepofhc6/image/upload/v1791402696/11.png',
     images: [
@@ -175,7 +175,7 @@ export const CATALOG: Product[] = [
     name: 'Buquê Mi Amorzão (6x6 Rosas e Girassóis)',
     price: 199.90,
     category: 'buques',
-    available: true,
+    available: false,
     tag: 'Rosas e Girassóis',
     image: 'https://res.cloudinary.com/uepofhc6/image/upload/v1791402696/5.png',
     images: [
@@ -196,7 +196,7 @@ export const CATALOG: Product[] = [
     name: 'Buquê Minha Vida (12x5 Rosas e Girassóis)',
     price: 299.90,
     category: 'buques',
-    available: true,
+    available: false,
     tag: 'Luxo',
     image: 'https://res.cloudinary.com/uepofhc6/image/upload/v1791402696/5.png',
     images: [
